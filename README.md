@@ -9,16 +9,67 @@
   </picture>
 </a>
 
-## Software Engineer · Industrial Systems · Open Source
+## About Me
 
-I build software for developer workflows and industrial operations, connecting field data, control systems, APIs and practical user interfaces. My work spans C and Java, CI diagnosis, code review, repository tooling, telemetry and autonomous retail.
+I work at the intersection of offshore electrical and instrumentation engineering and systems software. I build tools in **C, C++, Java and C#** for field telemetry, automation, alarm analysis, maintenance and operational safety.
 
-I lead **RF Offshore** and **RF WALLMARKET**, bringing engineering and operational experience together across offshore, industrial and retail environments. My portfolio includes working demos, source code, architecture notes and execution evidence.
+I lead **RF Offshore** and **RF WALLMARKET**. My work spans PLC and SCADA workflows, instrument data, operator interfaces and software maintenance. The tools below package industrial scenarios as repeatable exercises with synthetic data.
 
-**Core strengths:** C / C17 · Java · TypeScript · Python · PLC / SCADA · IoT telemetry · API and data modeling · security-minded engineering · technical leadership
+[Portfolio & laboratory](https://www.brunnodev.store/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/) · [Contact](mailto:contato@brunnodev.store) · [Execution evidence](#evidence)
 
-[Portfolio & laboratory](https://www.brunnodev.store/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/) · [Contact](mailto:contato@brunnodev.store) · [Live demos](#open-source-projects) · [Execution evidence](#evidence)
+## Offshore & industrial projects
 
+Each command starts a terminal replay without a clone, SDK or connected PLC. Project sites include the Windows commands and CLI references.
+
+### OFS2X (C++)
+
+Audit offshore muster readiness with vessel-specific crew eligibility, certificate checks, station staffing and timed drill replays.
+
+[Live project site](https://brunnojob.github.io/ofs2x-offshore-operations/) · [Source](https://github.com/brunnojob/ofs2x-offshore-operations)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/brunnojob/ofs2x-offshore-operations/main/run.sh | sh
+```
+
+### PLC Modbus Safety Controller (C++)
+
+Replay motor permissives, trips and reset decisions with a C++ motor state machine and an in-memory Modbus TCP gateway.
+
+[Live project site](https://brunnojob.github.io/plc-modbus-safety-controller/) · [Source](https://github.com/brunnojob/plc-modbus-safety-controller)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/brunnojob/plc-modbus-safety-controller/main/run.sh | sh
+```
+
+### Vibration Spectrum (C)
+
+Extract vibration RMS, crest factor, peak frequency and amplitude from offshore rotating equipment captures with a portable C17 CLI.
+
+[Live project site](https://brunnojob.github.io/c-offshore-vibration-spectrum/) · [Source](https://github.com/brunnojob/c-offshore-vibration-spectrum)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/brunnojob/c-offshore-vibration-spectrum/main/run.sh | sh
+```
+
+### Alarm Cascade Correlator (Java)
+
+Group offshore alarm cascades by equipment relationships and event time for faster first-out and sequence-of-events triage.
+
+[Live project site](https://brunnojob.github.io/java-offshore-alarm-cascade-correlator/) · [Source](https://github.com/brunnojob/java-offshore-alarm-cascade-correlator)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/brunnojob/java-offshore-alarm-cascade-correlator/main/run.sh | sh
+```
+
+### Calibration Regression (C#)
+
+Fit offshore transmitter calibration data with weighted least squares and report slope uncertainty, residuals and corrected readings.
+
+[Live project site](https://brunnojob.github.io/csharp-offshore-calibration-regression/) · [Source](https://github.com/brunnojob/csharp-offshore-calibration-regression)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/brunnojob/csharp-offshore-calibration-regression/main/run.sh | sh
+```
 
 ## Featured open-source tools
 
