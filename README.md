@@ -20,6 +20,18 @@ I lead **RF Offshore** and **RF WALLMARKET**, bringing engineering and operation
 [Portfolio & laboratory](https://www.brunnodev.store/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/) · [Contact](mailto:contato@brunnodev.store) · [Live demos](#open-source-projects) · [Execution evidence](#evidence)
 
 
+## Featured open-source tools
+
+**[PatchScope](https://github.com/brunnojob/patchscope)** turns a Git diff into a review checklist with file and line references. Try the sample in your browser, use the CLI locally, or add the Action to a pull request workflow.
+
+[Install PatchScope from GitHub Marketplace](https://github.com/marketplace/actions/patchscope-diff-review) · [Try a sample diff](https://brunnojob.github.io/patchscope/) · [Integration guide](https://github.com/brunnojob/patchscope#github-actions) · [Contribute](https://github.com/brunnojob/patchscope/blob/main/CONTRIBUTING.md)
+
+| Project | Start here |
+|---|---|
+| [DevStart Lab](https://github.com/brunnojob/devstart-lab) | [Learn Python, Git and your first pull request](https://brunnojob.github.io/devstart-lab/?lang=en) · [Português](https://brunnojob.github.io/devstart-lab/?lang=pt) |
+| [CIFuse](https://github.com/brunnojob/cifuse) | [Group repeated CI log failures with the GitHub Action](https://github.com/marketplace/actions/cifuse-ci-log-triage) |
+| [ForgeLabs](https://github.com/brunnojob/ForgeLabs) | [Turn GitHub check annotations into an investigation with the GitHub Action](https://github.com/marketplace/actions/forgelabs-ci-evidence) |
+
 ## GitHub activity and engineering skills
 
 GitHub activity and the current contribution streak are generated from public GitHub GraphQL data and refreshed hourly. The engineering skills below reflect my stated areas of practice and relative proficiency.
