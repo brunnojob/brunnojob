@@ -35,12 +35,19 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 <a id="open-source-projects"></a>
 <a id="tools-in-action"></a>
 
-## Open-source tools
+<a id="open-source-tools"></a>
 
-<table>
+<h2>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/tools.jpg" />
+  <img src="assets/profile/sections/tools.gif" width="940" alt="Open-source tools" />
+</picture>
+</h2>
+
+<table width="100%">
   <tr>
     <td>
-      <details open>
+      <details>
         <summary><strong>PatchScope</strong> · Git diff review</summary>
         <p>Turn a Git diff into a review checklist with file and line references.</p>
         <a href="https://github.com/brunnojob/patchscope#before-a-commit">
@@ -145,36 +152,147 @@ I build open-source tools for code review, CI triage, repository maintenance, an
   </tr>
 </table>
 
+<details>
+<summary><strong>Libraries and SDKs</strong></summary>
+
+- [YASBD](https://github.com/brunnojob/yasbd-lib) · Python library for rule-based sentence boundary detection.
+- [Agent Work Layer](https://github.com/brunnojob/agent-work-layer) · TypeScript SDK and validator for structured work orders and reports.
+- [Pix Dynamic Payload for .NET](https://github.com/brunnojob/pix-dynamic-payload-generator-dotnet) · C# library for dynamic Pix payloads and payment-provider integration.
+
+</details>
+
 <a id="all-projects"></a>
 
-## [ALL PROJECTS](PROJECTS.md)
-
-Browse the public repository catalog with a preview and description for each project.
+<h2>
+<a href="PROJECTS.md">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/projects.jpg" />
+  <img src="assets/profile/sections/projects.gif" width="940" alt="ALL PROJECTS" />
+</picture>
+</a>
+</h2>
 
 <a id="engineering-leadership"></a>
 <a id="offshore--industrial-projects"></a>
+<a id="industrial-and-offshore-engineering"></a>
 
-## Industrial and offshore engineering
+<h2>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/offshore.jpg" />
+  <img src="assets/profile/sections/offshore.gif" width="940" alt="Industrial and offshore engineering" />
+</picture>
+</h2>
 
-My field work covers PLC and SCADA workflows, instrument data, alarms, maintenance, and operational safety.
+My field work covers PLC and SCADA workflows, instrument data, alarms, maintenance, and operational safety. The terminal replays use synthetic data.
 
-| Open-source project | What it does |
-| --- | --- |
-| [OFS2X](https://github.com/brunnojob/ofs2x-offshore-operations) · [Demo](https://brunnojob.github.io/ofs2x-offshore-operations/) | C++ crew eligibility, certificate checks, muster staffing, and timed drill replay. |
-| [PLC Modbus Safety Controller](https://github.com/brunnojob/plc-modbus-safety-controller) · [Demo](https://brunnojob.github.io/plc-modbus-safety-controller/) | C++ motor permissives, trips, and reset decisions with an in-memory Modbus TCP gateway. |
-| [Vibration Spectrum](https://github.com/brunnojob/c-offshore-vibration-spectrum) · [Quick start](https://github.com/brunnojob/c-offshore-vibration-spectrum#quick-start-zero-install--1-command) | C17 CLI for RMS, crest factor, peak frequency, and amplitude in vibration captures. |
-| [Alarm Cascade Correlator](https://github.com/brunnojob/java-offshore-alarm-cascade-correlator) · [Quick start](https://github.com/brunnojob/java-offshore-alarm-cascade-correlator#quick-start-zero-install--1-command) | Java analysis of alarm cascades by equipment relationship and event time. |
-| [Calibration Regression](https://github.com/brunnojob/csharp-offshore-calibration-regression) · [Quick start](https://github.com/brunnojob/csharp-offshore-calibration-regression#quick-start-zero-install--1-command) | C# weighted least squares for transmitter calibration, with uncertainty, residuals, and corrected readings. |
+<details>
+<summary><strong>OFS2X</strong> · Offshore muster planning</summary>
 
-The quick-start guides include terminal replay commands and Windows instructions. The terminal replays use synthetic data and run without a connected PLC, SDK, or repository clone.
+C++ crew eligibility, certificate checks, muster staffing, and timed drill replay.
+
+<a href="https://brunnojob.github.io/ofs2x-offshore-operations/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/ofs2x-offshore-operations.jpg" />
+  <img src="https://raw.githubusercontent.com/brunnojob/ofs2x-offshore-operations/main/assets/demo.gif" width="740" alt="OFS2X terminal replay" />
+</picture>
+</a>
+
+[Source](https://github.com/brunnojob/ofs2x-offshore-operations) · [Demo](https://brunnojob.github.io/ofs2x-offshore-operations/)
+
+</details>
+
+<details>
+<summary><strong>PLC Modbus Safety Controller</strong> · Motor safety logic</summary>
+
+C++ motor permissives, trips, and reset decisions with an in-memory Modbus TCP gateway.
+
+<a href="https://brunnojob.github.io/plc-modbus-safety-controller/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/plc-modbus-safety-controller.jpg" />
+  <img src="https://raw.githubusercontent.com/brunnojob/plc-modbus-safety-controller/main/assets/demo.gif" width="740" alt="PLC Modbus Safety Controller terminal replay" />
+</picture>
+</a>
+
+[Source](https://github.com/brunnojob/plc-modbus-safety-controller) · [Demo](https://brunnojob.github.io/plc-modbus-safety-controller/)
+
+</details>
+
+<details>
+<summary><strong>Vibration Spectrum</strong> · Rotating equipment</summary>
+
+C17 CLI for RMS, crest factor, peak frequency, and amplitude in vibration captures.
+
+<a href="https://github.com/brunnojob/c-offshore-vibration-spectrum#quick-start-zero-install--1-command">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/c-offshore-vibration-spectrum.jpg" />
+  <img src="https://raw.githubusercontent.com/brunnojob/c-offshore-vibration-spectrum/main/assets/demo.gif" width="740" alt="Vibration Spectrum terminal replay" />
+</picture>
+</a>
+
+[Source](https://github.com/brunnojob/c-offshore-vibration-spectrum) · [Quick start](https://github.com/brunnojob/c-offshore-vibration-spectrum#quick-start-zero-install--1-command)
+
+</details>
+
+<details>
+<summary><strong>Alarm Cascade Correlator</strong> · Alarm triage</summary>
+
+Java analysis of alarm cascades by equipment relationship and event time.
+
+<a href="https://github.com/brunnojob/java-offshore-alarm-cascade-correlator#quick-start-zero-install--1-command">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/java-offshore-alarm-cascade-correlator.jpg" />
+  <img src="https://raw.githubusercontent.com/brunnojob/java-offshore-alarm-cascade-correlator/main/assets/demo.gif" width="740" alt="Alarm Cascade Correlator terminal replay" />
+</picture>
+</a>
+
+[Source](https://github.com/brunnojob/java-offshore-alarm-cascade-correlator) · [Quick start](https://github.com/brunnojob/java-offshore-alarm-cascade-correlator#quick-start-zero-install--1-command)
+
+</details>
+
+<details>
+<summary><strong>Calibration Regression</strong> · Transmitter calibration</summary>
+
+C# weighted least squares for transmitter calibration, with uncertainty, residuals, and corrected readings.
+
+<a href="https://github.com/brunnojob/csharp-offshore-calibration-regression#quick-start-zero-install--1-command">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/csharp-offshore-calibration-regression.jpg" />
+  <img src="https://raw.githubusercontent.com/brunnojob/csharp-offshore-calibration-regression/main/assets/demo.gif" width="740" alt="Calibration Regression terminal replay" />
+</picture>
+</a>
+
+[Source](https://github.com/brunnojob/csharp-offshore-calibration-regression) · [Quick start](https://github.com/brunnojob/csharp-offshore-calibration-regression#quick-start-zero-install--1-command)
+
+</details>
+
 
 <a id="skills"></a>
 <a id="engineering-toolkit"></a>
 <a id="languages-i-use"></a>
+<a id="engineering-practice"></a>
 
-## Engineering practice
+<h2>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/practice.jpg" />
+  <img src="assets/profile/sections/practice.gif" width="940" alt="Engineering practice" />
+</picture>
+</h2>
 
-C and Java are my foundation. I start with what a device can measure and what an operator needs to see. Then I design the protocol, data model, and interface and use tests and recorded runs to verify the result. [Field-to-interface diagram](assets/noir/signal-path-blue.png) · [Animated diagram](assets/noir/signal-path-blue.gif) · [Mobile diagram](assets/noir/signal-path-mobile-blue.png)
+C and Java are my foundation. I start with what a device can measure and what an operator needs to see. Then I design the protocol, data model, and interface and use tests and recorded runs to verify the result.
+
+<details>
+<summary><strong>Field-to-interface architecture</strong></summary>
+
+<a href="assets/noir/signal-path-blue.png">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/noir/signal-path-blue.png" />
+  <img src="assets/noir/signal-path-blue.gif" width="740" alt="Signal path from field devices through PLC logic to the operator interface" />
+</picture>
+</a>
+
+[Mobile diagram](assets/noir/signal-path-mobile-blue.png)
+
+</details>
 
 <details>
 <summary>Technical toolkit and code examples</summary>
@@ -193,13 +311,32 @@ C and Java are my foundation. I start with what a device can measure and what an
 
 <a id="evidence"></a>
 <a id="execution-proof"></a>
+<a id="execution-evidence"></a>
 
-## Execution evidence
+<h2>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/evidence.jpg" />
+  <img src="assets/profile/sections/evidence.gif" width="940" alt="Execution evidence" />
+</picture>
+</h2>
 
 [Verified runs and tested commits](docs/proof/INDEX.md) · [Operations archive](https://vercel-home-telemetry-api.vercel.app/laboratory.html) · [PatchScope walkthrough](https://brunnojob.github.io/patchscope/docs/launch/demo.html)
 
 <details>
-<summary>Field systems and workbench photos</summary>
+<summary><strong>Field systems and workbench</strong></summary>
+
+<a href="assets/projects/iot-dashboard.jpg">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/iot-dashboard.jpg" />
+  <img src="assets/projects/telemetry-preview.gif" width="420" alt="ESP32 telemetry from the serial monitor to the operations dashboard" />
+</picture>
+</a>
+<a href="assets/projects/just-for-fun-2.jpeg">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/just-for-fun-2.jpeg" />
+  <img src="assets/projects/workbench-preview.gif" width="420" alt="Workbench, hardware prototype, and retail application" />
+</picture>
+</a>
 
 - **RF Solutions × Stone POS.** [Terminal application](assets/projects/stone-pos-system.png)
 - **Offshore Fleet POB platform.** [Personnel, drills, and lifeboat status](assets/projects/ofs-fleet-dashboard.jpg)
@@ -209,9 +346,24 @@ C and Java are my foundation. I start with what a device can measure and what an
 </details>
 
 <a id="github-activity-and-engineering-skills"></a>
+<a id="github-activity"></a>
 
-## GitHub activity
+<h2>
+<a href="https://github.com/brunnojob#contributions">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/sections/activity.jpg" />
+  <img src="assets/profile/sections/activity.gif" width="940" alt="GitHub activity" />
+</picture>
+</a>
+</h2>
 
-[Contribution history](https://github.com/brunnojob#contributions) · [Live metrics and self-assessed engineering skills](assets/profile/profile-live.svg)
+<details>
+<summary><strong>Live metrics and engineering skills</strong></summary>
+
+[![GitHub activity and self-assessed engineering skills](assets/profile/profile-live.svg)](https://github.com/brunnojob#contributions)
+
+[Contribution history](https://github.com/brunnojob#contributions)
+
+</details>
 
 Original source and documentation are available under the [MIT license](LICENSE). Third-party dependencies and media retain their terms.
