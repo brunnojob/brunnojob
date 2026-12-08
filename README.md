@@ -1,12 +1,17 @@
 <a id="top"></a>
 
-[![Brunno Studio — open-source engineering portfolio](assets/profile/studio-banner.jpg)](https://brunnodev.store/)
+<a href="https://brunnodev.store/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/studio-banner.jpg" />
+    <img src="assets/profile/studio-banner.gif" width="920" alt="Brunno Studio — open-source engineering portfolio" />
+  </picture>
+</a>
 
 # Brunno Silveira
 
 I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects offshore electrical and instrumentation systems to software, from field signals and PLC logic to telemetry and operator interfaces.
 
-[Portfolio](https://brunnodev.store/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/) · [Email](mailto:contato@brunnodev.store) · [Project catalog](PROJECTS.md) · [Execution evidence](#evidence)
+[Portfolio](https://brunnodev.store/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/) · [Email](mailto:contato@brunnodev.store) · [Tool demos](#tools-in-action) · [Project catalog](PROJECTS.md) · [Execution evidence](#evidence)
 
 <a id="featured-open-source-tools"></a>
 <a id="tools-for-the-developer-community"></a>
@@ -25,6 +30,44 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 <a id="all-projects"></a>
 
 [Full project catalog](PROJECTS.md) · [All public repositories](https://github.com/brunnojob?tab=repositories)
+
+## Tools in action
+
+<details open>
+<summary><strong>PatchScope · Inspect a staged change</strong></summary>
+
+<a href="https://github.com/brunnojob/patchscope#before-a-commit">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/brunnojob/patchscope/main/docs/media/terminal-preview.png" />
+    <img src="https://raw.githubusercontent.com/brunnojob/patchscope/main/docs/media/before-commit.gif" alt="PatchScope finds a breaking route change in a staged diff and opens the finding in the terminal" />
+  </picture>
+</a>
+
+</details>
+
+<details>
+<summary><strong>CIFuse · Group repeated CI errors</strong></summary>
+
+<a href="https://brunnojob.github.io/cifuse/#workbench">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/cifuse-grouping.jpg" />
+    <img src="assets/profile/cifuse-grouping.gif" alt="CIFuse opens error group TS2322 and shows three occurrences across two source files" />
+  </picture>
+</a>
+
+</details>
+
+<details>
+<summary><strong>RepoRelief · Inspect a maintenance plan</strong></summary>
+
+<a href="https://brunnojob.github.io/reporelief/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/reporelief-preview.jpg" />
+    <img src="https://raw.githubusercontent.com/brunnojob/reporelief/main/docs/assets/demo.gif" alt="RepoRelief previews a sample maintenance plan with file-level findings" />
+  </picture>
+</a>
+
+</details>
 
 <a id="engineering-leadership"></a>
 <a id="offshore--industrial-projects"></a>
