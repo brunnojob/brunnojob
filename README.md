@@ -1,80 +1,162 @@
 <a id="top"></a>
 
-<a href="https://brunnodev.store/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/studio-banner.jpg" />
-    <img src="assets/profile/studio-banner.gif" width="920" alt="Brunno Studio — open-source engineering portfolio" />
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/studio-banner.jpg" />
+  <img src="assets/profile/studio-banner.gif" width="920" alt="brunnodev — open-source engineering" />
+</picture>
 
-# Brunno Silveira
+# brunnodev
 
-I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects offshore electrical and instrumentation systems to software, from field signals and PLC logic to telemetry and operator interfaces.
+**Software Engineer | E&amp;I Engineer | OFFSHORE Automation Developer**
 
-[Portfolio](https://brunnodev.store/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/) · [Email](mailto:contato@brunnodev.store) · [Tool demos](#tools-in-action) · [Project catalog](PROJECTS.md) · [Execution evidence](#evidence)
+I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects field signals and PLC logic to telemetry and operator interfaces.
+
+<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="ENTER ON LABORATORY" /></a>
+
+## CEO at [RF Offshore](https://rf-offshore.com/) &amp; [RF WALLMARKET](https://rfwallmarket.com/)
+
+<p>
+  <a href="https://rf-offshore.com/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/offshore-motion.png" />
+      <img src="assets/profile/offshore-motion.gif" width="350" alt="RF Offshore — industrial systems and field operations" />
+    </picture>
+  </a>
+  <a href="https://rfwallmarket.com/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/wallmarket-motion.png" />
+      <img src="assets/profile/wallmarket-motion.gif" width="350" alt="RF WALLMARKET — retail systems and automation" />
+    </picture>
+  </a>
+</p>
 
 <a id="featured-open-source-tools"></a>
 <a id="tools-for-the-developer-community"></a>
 <a id="open-source-projects"></a>
+<a id="tools-in-action"></a>
 
 ## Open-source tools
 
-- **[PatchScope](https://github.com/brunnojob/patchscope)** turns Git diffs into review checklists with file and line references. [Browser demo](https://brunnojob.github.io/patchscope/) · [GitHub Action](https://github.com/marketplace/actions/patchscope-diff-review) · [Integration guide](https://github.com/brunnojob/patchscope#github-actions) · [Contribute](https://github.com/brunnojob/patchscope/blob/main/CONTRIBUTING.md)
-- **[CIFuse](https://github.com/brunnojob/cifuse)** groups CI failures by error code and file, with log evidence and investigation steps. [Browser workbench](https://brunnojob.github.io/cifuse/) · [GitHub Action](https://github.com/marketplace/actions/cifuse-ci-log-triage)
-- **[RepoRelief](https://github.com/brunnojob/reporelief)** prioritizes repository maintenance by checking documentation, local links, test-file matches, and CI readiness. [Browser workbench](https://brunnojob.github.io/reporelief/)
-- **[ForgeLabs](https://github.com/brunnojob/ForgeLabs)** turns failed GitHub Actions runs and check annotations into source-linked investigations. [Browser workbench](https://brunnojob.github.io/ForgeLabs/) · [GitHub Action](https://github.com/marketplace/actions/forgelabs-ci-evidence)
-- **[DevStart Lab](https://github.com/brunnojob/devstart-lab)** teaches programming, Python, and Git through exercises that lead to a first pull request. [English](https://brunnojob.github.io/devstart-lab/?lang=en) · [Portuguese](https://brunnojob.github.io/devstart-lab/?lang=pt)
-- **[SCADA Code Studio](https://github.com/brunnojob/scada-code-studio)** lets you inspect industrial control logic and recorded execution examples in the browser. [Open the studio](https://brunnojob.github.io/scada-code-studio/)
-- **[RevScope](https://github.com/brunnojob/revscope)** is a searchable guide to tools and documentation for authorized reverse engineering. [Browse the catalog](https://brunnojob.github.io/revscope/)
+<table>
+  <tr>
+    <td>
+      <details open>
+        <summary><strong>PatchScope</strong> · Git diff review</summary>
+        <p>Turn a Git diff into a review checklist with file and line references.</p>
+        <a href="https://github.com/brunnojob/patchscope#before-a-commit">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/brunnojob/patchscope/main/docs/media/terminal-preview.png" />
+            <img src="https://raw.githubusercontent.com/brunnojob/patchscope/main/docs/media/before-commit.gif" alt="PatchScope opens a finding in a staged Git diff" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/patchscope">Source</a> · <a href="https://brunnojob.github.io/patchscope/">Browser demo</a> · <a href="https://github.com/marketplace/actions/patchscope-diff-review">GitHub Action</a> · <a href="https://github.com/brunnojob/patchscope#github-actions">Integration guide</a> · <a href="https://github.com/brunnojob/patchscope/blob/main/CONTRIBUTING.md">Contribute</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <details>
+        <summary><strong>CIFuse</strong> · CI log triage</summary>
+        <p>Group repeated CI failures by error code and file, with exact log lines and investigation steps.</p>
+        <a href="https://brunnojob.github.io/cifuse/#workbench">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/cifuse-grouping.jpg" />
+            <img src="assets/profile/cifuse-grouping.gif" alt="CIFuse expands TS2322 and shows its occurrences in two source files" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/cifuse">Source</a> · <a href="https://brunnojob.github.io/cifuse/">Browser workbench</a> · <a href="https://github.com/marketplace/actions/cifuse-ci-log-triage">GitHub Action</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <details>
+        <summary><strong>RepoRelief</strong> · Repository maintenance</summary>
+        <p>Find missing documentation, broken local links, and gaps in test-file naming or CI setup.</p>
+        <a href="https://brunnojob.github.io/reporelief/">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/reporelief-preview.jpg" />
+            <img src="https://raw.githubusercontent.com/brunnojob/reporelief/main/docs/assets/demo.gif" alt="RepoRelief walks through a sample repository maintenance plan" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/reporelief">Source</a> · <a href="https://brunnojob.github.io/reporelief/">Browser workbench</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <details>
+        <summary><strong>ForgeLabs</strong> · GitHub Actions investigations</summary>
+        <p>Turn failed workflow runs and check annotations into source-linked investigations.</p>
+        <a href="https://brunnojob.github.io/ForgeLabs/">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/brunnojob/ForgeLabs/main/public/forge-lab/media/ci-en.webp" />
+            <img src="https://raw.githubusercontent.com/brunnojob/ForgeLabs/main/public/forge-lab/media/forgelab-preview-en.gif" alt="ForgeLabs presents a source-linked CI investigation in the workbench" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/ForgeLabs">Source</a> · <a href="https://brunnojob.github.io/ForgeLabs/">Browser workbench</a> · <a href="https://github.com/marketplace/actions/forgelabs-ci-evidence">GitHub Action</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <details>
+        <summary><strong>DevStart Lab</strong> · Programming and Git</summary>
+        <p>Practice Python and Git through exercises that lead to a first pull request.</p>
+        <a href="https://brunnojob.github.io/devstart-lab/?lang=en">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/brunnojob/devstart-lab/main/public/media/devstart-lab-preview.png" />
+            <img src="https://raw.githubusercontent.com/brunnojob/devstart-lab/main/public/media/devstart-lab-tour.gif" alt="DevStart Lab tours the programming roadmap and interactive exercises" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/devstart-lab">Source</a> · <a href="https://brunnojob.github.io/devstart-lab/?lang=en">English lab</a> · <a href="https://brunnojob.github.io/devstart-lab/?lang=pt">Portuguese lab</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <details>
+        <summary><strong>SCADA Code Studio</strong> · Industrial control simulation</summary>
+        <p>Operate a simulated control panel and see how the ladder diagram responds.</p>
+        <a href="https://brunnojob.github.io/scada-code-studio/">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/scada-studio-preview.jpg" />
+            <img src="assets/profile/scada-studio-preview.gif" alt="The simulated SCADA motor starts and stops while ladder states change" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/scada-code-studio">Source</a> · <a href="https://brunnojob.github.io/scada-code-studio/">Open the studio</a></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <details>
+        <summary><strong>RevScope</strong> · Reverse engineering reference</summary>
+        <p>Browse a searchable directory of tools and documentation for authorized analysis.</p>
+        <a href="https://brunnojob.github.io/revscope/">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/revscope-preview.jpg" />
+            <img src="https://raw.githubusercontent.com/brunnojob/revscope/main/assets/catalog-preview.gif" alt="RevScope filters a searchable catalog of reverse engineering tools" />
+          </picture>
+        </a>
+        <p><a href="https://github.com/brunnojob/revscope">Source</a> · <a href="https://brunnojob.github.io/revscope/">Browse the catalog</a></p>
+      </details>
+    </td>
+  </tr>
+</table>
 
 <a id="all-projects"></a>
 
-[Full project catalog](PROJECTS.md) · [All public repositories](https://github.com/brunnojob?tab=repositories)
+## [ALL PROJECTS](PROJECTS.md)
 
-## Tools in action
-
-<details open>
-<summary><strong>PatchScope · Inspect a staged change</strong></summary>
-
-<a href="https://github.com/brunnojob/patchscope#before-a-commit">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/brunnojob/patchscope/main/docs/media/terminal-preview.png" />
-    <img src="https://raw.githubusercontent.com/brunnojob/patchscope/main/docs/media/before-commit.gif" alt="PatchScope finds a breaking route change in a staged diff and opens the finding in the terminal" />
-  </picture>
-</a>
-
-</details>
-
-<details>
-<summary><strong>CIFuse · Group repeated CI errors</strong></summary>
-
-<a href="https://brunnojob.github.io/cifuse/#workbench">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/cifuse-grouping.jpg" />
-    <img src="assets/profile/cifuse-grouping.gif" alt="CIFuse opens error group TS2322 and shows three occurrences across two source files" />
-  </picture>
-</a>
-
-</details>
-
-<details>
-<summary><strong>RepoRelief · Inspect a maintenance plan</strong></summary>
-
-<a href="https://brunnojob.github.io/reporelief/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/reporelief-preview.jpg" />
-    <img src="https://raw.githubusercontent.com/brunnojob/reporelief/main/docs/assets/demo.gif" alt="RepoRelief previews a sample maintenance plan with file-level findings" />
-  </picture>
-</a>
-
-</details>
+Browse the public repository catalog with a preview and description for each project.
 
 <a id="engineering-leadership"></a>
 <a id="offshore--industrial-projects"></a>
 
 ## Industrial and offshore engineering
 
-I lead [RF Offshore](https://rf-offshore.com/) in offshore field operations and industrial systems, and [RF WALLMARKET](https://rfwallmarket.com/) in autonomous retail and operational technology. I work on PLC and SCADA workflows, instrument data, alarms, maintenance, and operational safety.
+My field work covers PLC and SCADA workflows, instrument data, alarms, maintenance, and operational safety.
 
 | Open-source project | What it does |
 | --- | --- |
