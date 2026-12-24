@@ -17,10 +17,7 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 
 <p>
   <a href="https://rf-offshore.com/">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/offshore-motion.png" />
-      <img src="assets/profile/offshore-motion.gif" width="350" alt="RF Offshore — industrial systems and field operations" />
-    </picture>
+    <img src="assets/profile/offshore-motion.png" width="350" alt="RF Offshore — industrial systems and field operations" />
   </a>
   <a href="https://rfwallmarket.com/">
     <picture>
