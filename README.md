@@ -11,7 +11,7 @@
 
 I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects field signals and PLC logic to telemetry and operator interfaces.
 
-<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="ENTER ON LABORATORY" /></a>
+<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="ENTER ON LABORATORY" /></a> &nbsp; <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="275" alt="Serviços brasileiros" /></a>
 
 ## CEO at [RF Offshore](https://rf-offshore.com/) &amp; [RF WALLMARKET](https://rfwallmarket.com/)
 
@@ -30,6 +30,52 @@ I build open-source tools for code review, CI triage, repository maintenance, an
   </a>
 </p>
 
+## Tech Stack
+
+### Languages
+
+![C](https://img.shields.io/badge/C-465C88?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-673392?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-346F9F?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-BC4E20?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7544CB?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-D84424?style=for-the-badge&logo=swift&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-977500?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-AB2424?style=for-the-badge&logo=ruby&logoColor=white)
+
+### Web, mobile & data
+
+![React](https://img.shields.io/badge/React-167B96?style=for-the-badge&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-387B39?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-008477?style=for-the-badge&logo=fastapi&logoColor=white)
+![Android](https://img.shields.io/badge/Android-207951?style=for-the-badge&logo=android&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-164D75?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-247459?style=for-the-badge&logo=supabase&logoColor=white)
+
+### Industrial automation & IoT
+
+![PLC](https://img.shields.io/badge/PLC-4D5265?style=for-the-badge)
+![SCADA](https://img.shields.io/badge/SCADA-026F88?style=for-the-badge)
+![HMI](https://img.shields.io/badge/HMI-246193?style=for-the-badge)
+![Structured Text](https://img.shields.io/badge/Structured%20Text-655299?style=for-the-badge)
+![Modbus TCP](https://img.shields.io/badge/Modbus%20TCP-396374?style=for-the-badge)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-007F84?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-C53127?style=for-the-badge&logo=espressif&logoColor=white)
+![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white)
+
+### Infrastructure & tools
+
+![Linux](https://img.shields.io/badge/Linux-353942?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-D44325?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1764C0?style=for-the-badge&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-354357?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-BB510B?style=for-the-badge&logo=cloudflare&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-383C43?style=for-the-badge&logo=githubpages&logoColor=white)
+
 <a id="featured-open-source-tools"></a>
 <a id="tools-for-the-developer-community"></a>
 <a id="open-source-projects"></a>
@@ -44,11 +90,22 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 </picture>
 </h2>
 
+### Video demos
+
+[DevStart Lab](https://brunnojob.tech/?video=devstart-lab) · [RepoRelief](https://brunnojob.tech/?video=reporelief) · [PatchScope](https://brunnojob.tech/?video=patchscope)
+
+[flowpilot](https://brunnojob.tech/?video=flowpilot) · [Industrial IoT Sentinel](https://brunnojob.tech/?video=industrial-iot-sentinel) · [ForgeLab](https://brunnojob.tech/?video=ForgeLabs)
+
+[CIFuse](https://brunnojob.tech/?video=cifuse) · [PLC Modbus](https://brunnojob.tech/?video=plc-modbus-safety-controller) · [Vida em Dia](https://brunnojob.tech/?video=vida-em-dia)
+
+[StackAtlas](https://brunnojob.tech/?video=stackatlas) · [OFS2X](https://brunnojob.tech/?video=ofs2x-offshore-operations) · [SCADA Code Studio](https://brunnojob.tech/?video=scada-code-studio)
+
 <table width="100%">
   <tr>
     <td>
       <details>
         <summary><strong>PatchScope</strong> · Git diff review</summary>
+        <p><a href="https://brunnojob.tech/?video=patchscope">Watch the PatchScope demo</a></p>
         <p>Turn a Git diff into a review checklist with file and line references.</p>
         <a href="https://github.com/brunnojob/patchscope#before-a-commit">
           <picture>
@@ -64,6 +121,7 @@ I build open-source tools for code review, CI triage, repository maintenance, an
     <td>
       <details>
         <summary><strong>CIFuse</strong> · CI log triage</summary>
+        <p><a href="https://brunnojob.tech/?video=cifuse">Watch the CIFuse demo</a></p>
         <p>Group repeated CI failures by error code and file, with exact log lines and investigation steps.</p>
         <a href="https://brunnojob.github.io/cifuse/#workbench">
           <picture>
@@ -79,6 +137,7 @@ I build open-source tools for code review, CI triage, repository maintenance, an
     <td>
       <details>
         <summary><strong>RepoRelief</strong> · Repository maintenance</summary>
+        <p><a href="https://brunnojob.tech/?video=reporelief">Watch the RepoRelief demo</a></p>
         <p>Find missing documentation, broken local links, and gaps in test-file naming or CI setup.</p>
         <a href="https://brunnojob.github.io/reporelief/">
           <picture>
@@ -94,6 +153,7 @@ I build open-source tools for code review, CI triage, repository maintenance, an
     <td>
       <details>
         <summary><strong>ForgeLabs</strong> · GitHub Actions investigations</summary>
+        <p><a href="https://brunnojob.tech/?video=ForgeLabs">Watch the ForgeLab demo</a></p>
         <p>Turn failed workflow runs and check annotations into source-linked investigations.</p>
         <a href="https://brunnojob.github.io/ForgeLabs/">
           <picture>
@@ -109,6 +169,7 @@ I build open-source tools for code review, CI triage, repository maintenance, an
     <td>
       <details>
         <summary><strong>DevStart Lab</strong> · Programming and Git</summary>
+        <p><a href="https://brunnojob.tech/?video=devstart-lab">Watch the DevStart Lab demo</a></p>
         <p>Practice Python and Git through exercises that lead to a first pull request.</p>
         <a href="https://brunnojob.github.io/devstart-lab/?lang=en">
           <picture>
@@ -124,6 +185,7 @@ I build open-source tools for code review, CI triage, repository maintenance, an
     <td>
       <details>
         <summary><strong>SCADA Code Studio</strong> · Industrial control simulation</summary>
+        <p><a href="https://brunnojob.tech/?video=scada-code-studio">Watch the SCADA Code Studio demo</a></p>
         <p>Operate a simulated control panel and see how the ladder diagram responds.</p>
         <a href="https://brunnojob.github.io/scada-code-studio/">
           <picture>
@@ -187,6 +249,7 @@ My field work covers PLC and SCADA workflows, instrument data, alarms, maintenan
 
 <details>
 <summary><strong>OFS2X</strong> · Offshore muster planning</summary>
+        <p><a href="https://brunnojob.tech/?video=ofs2x-offshore-operations">Watch the OFS2X demo</a></p>
 
 C++ crew eligibility, certificate checks, muster staffing, and timed drill replay.
 
@@ -203,6 +266,7 @@ C++ crew eligibility, certificate checks, muster staffing, and timed drill repla
 
 <details>
 <summary><strong>PLC Modbus Safety Controller</strong> · Motor safety logic</summary>
+        <p><a href="https://brunnojob.tech/?video=plc-modbus-safety-controller">Watch the PLC Modbus demo</a></p>
 
 C++ motor permissives, trips, and reset decisions with an in-memory Modbus TCP gateway.
 
