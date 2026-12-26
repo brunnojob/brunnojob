@@ -11,7 +11,11 @@
 
 I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects field signals and PLC logic to telemetry and operator interfaces.
 
-<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="ENTER ON LABORATORY" /></a> &nbsp; <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="275" alt="Serviços brasileiros" /></a>
+<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="International open-source lab" /></a> &nbsp; <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="275" alt="Serviços brasileiros" /></a>
+
+[Explore the open-source catalog](https://github.com/brunnojob/brunnojob/blob/main/OPEN-SOURCE.md)
+
+[International open-source lab](https://brunnodev.store/) · [Serviços no Brasil](https://brunnojob.tech/) · [Instagram](https://www.instagram.com/brunnoengineer/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/)
 
 ## CEO at [RF Offshore](https://rf-offshore.com/) &amp; [RF WALLMARKET](https://rfwallmarket.com/)
 
