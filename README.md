@@ -77,6 +77,10 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-BB510B?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-383C43?style=for-the-badge&logo=githubpages&logoColor=white)
 
+> **Official Notice:** Any third-party sale of open-source projects, repositories, or source code bearing my name (Brunno Silveira / brunnojob) is unauthorized and fraudulent. Commercial tools and services are sold exclusively through <https://brunnodev.store/> and <https://brunnojob.tech/>. Do not pay external sellers.
+>
+> **Aviso Oficial:** Qualquer venda por terceiros de projetos open-source, repositórios ou códigos contendo meu nome (Brunno Silveira / brunnojob) é não autorizada e fraudulenta. A venda oficial de ferramentas e serviços é feita exclusivamente através de <https://brunnodev.store/> e <https://brunnojob.tech/>. Não efetue pagamentos a vendedores externos.
+
 <a id="featured-open-source-tools"></a>
 <a id="tools-for-the-developer-community"></a>
 <a id="open-source-projects"></a>
