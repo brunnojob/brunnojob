@@ -11,7 +11,7 @@
 
 I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects field signals and PLC logic to telemetry and operator interfaces.
 
-<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="International open-source lab" /></a> &nbsp; <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="275" alt="Serviços brasileiros" /></a>
+<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="International open-source lab" /></a> &nbsp; <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="275" alt="Serviços brasileiros" /></a> &nbsp; <a href="https://loja.brunnojob.tech/"><img src="assets/profile/brunnojob-loja.svg" width="275" alt="brunnojob Loja" /></a>
 
 [Explore the open-source catalog](https://github.com/brunnojob/brunnojob/blob/main/OPEN-SOURCE.md)
 
@@ -79,9 +79,9 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-BB510B?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-383C43?style=for-the-badge&logo=githubpages&logoColor=white)
 
-> **Official Notice:** Any third-party sale of open-source projects, repositories, or source code bearing my name (Brunno Silveira / brunnojob) is unauthorized and fraudulent. Commercial tools and services are sold exclusively through <https://brunnodev.store/> and <https://brunnojob.tech/>. Do not pay external sellers.
+> **Official Notice:** Any third-party sale of open-source projects, repositories, or source code bearing my name (Brunno Silveira / brunnojob) is unauthorized and fraudulent. Commercial tools and services are sold exclusively through <https://loja.brunnojob.tech/>. Do not pay external sellers.
 >
-> **Aviso Oficial:** Qualquer venda por terceiros de projetos open-source, repositórios ou códigos contendo meu nome (Brunno Silveira / brunnojob) é não autorizada e fraudulenta. A venda oficial de ferramentas e serviços é feita exclusivamente através de <https://brunnodev.store/> e <https://brunnojob.tech/>. Não efetue pagamentos a vendedores externos.
+> **Aviso Oficial:** Qualquer venda por terceiros de projetos open-source, repositórios ou códigos contendo meu nome (Brunno Silveira / brunnojob) é não autorizada e fraudulenta. A venda oficial de ferramentas e serviços é feita exclusivamente através de <https://loja.brunnojob.tech/>. Não efetue pagamentos a vendedores externos.
 
 <a id="featured-open-source-tools"></a>
 <a id="tools-for-the-developer-community"></a>
