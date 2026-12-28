@@ -11,7 +11,7 @@
 
 I build open-source tools for code review, CI triage, repository maintenance, and learning. My engineering work connects field signals and PLC logic to telemetry and operator interfaces.
 
-<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="275" alt="International open-source lab" /></a> &nbsp; <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="275" alt="Serviços brasileiros" /></a> &nbsp; <a href="https://loja.brunnojob.tech/"><img src="assets/profile/brunnojob-loja.svg" width="275" alt="brunnojob Loja" /></a>
+<a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="32%" alt="International open-source lab" /></a> <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="32%" alt="Serviços brasileiros" /></a> <a href="https://loja.brunnojob.tech/"><img src="assets/profile/brunnojob-loja.svg" width="32%" alt="brunnojob Loja" /></a>
 
 [Explore the open-source catalog](https://github.com/brunnojob/brunnojob/blob/main/OPEN-SOURCE.md)
 
