@@ -13,6 +13,10 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 
 <a href="https://brunnodev.store/"><img src="assets/profile/enter-laboratory.png" width="32%" alt="International open-source lab" /></a> <a href="https://brunnojob.tech/"><img src="assets/profile/servicos-br.svg" width="32%" alt="Serviços brasileiros" /></a> <a href="https://loja.brunnojob.tech/"><img src="assets/profile/brunnojob-loja.svg" width="32%" alt="brunnojob Loja" /></a>
 
+**[Loja oficial brunnojob](https://loja.brunnojob.tech/)** · [Ver demonstrações em vídeo](https://loja.brunnojob.tech/#demonstracoes)
+
+Veja como investigar falhas de CI com o CIFuse, preparar orçamentos para WhatsApp ou acompanhar vendas e estoque no PDV Mobile.
+
 [Explore the open-source catalog](https://github.com/brunnojob/brunnojob/blob/main/OPEN-SOURCE.md)
 
 [International open-source lab](https://brunnodev.store/) · [Serviços no Brasil](https://brunnojob.tech/) · [Instagram](https://www.instagram.com/brunnoengineer/) · [LinkedIn](https://www.linkedin.com/in/brunnojob/)
