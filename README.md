@@ -19,6 +19,8 @@ I build open-source tools for code review, CI triage, repository maintenance, an
 
 ## CEO at [RF Offshore](https://rf-offshore.com/) &amp; [RF WALLMARKET](https://rfwallmarket.com/)
 
+[![gayanvoice/top-github-users/brazil](https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/brazil/brunnojob.svg)](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/brazil.md#brunnojob)
+
 <p>
   <a href="https://rf-offshore.com/">
     <img src="assets/profile/offshore-motion.png" width="350" alt="RF Offshore — industrial systems and field operations" />
